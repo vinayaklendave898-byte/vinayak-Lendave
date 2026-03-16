@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Developer Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#020617;
+position:sticky;
+top:0;
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:18px;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(120deg,#0f172a,#020617);
+}
+
+.hero h1{
+font-size:55px;
+color:#38bdf8;
+}
+
+.hero p{
+margin-top:10px;
+opacity:.8;
+}
+
+/* SECTION */
+
+section{
+padding:80px 10%;
+text-align:center;
+}
+
+h2{
+font-size:36px;
+margin-bottom:30px;
+color:#38bdf8;
+}
+
+/* SKILLS */
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.skill{
+background:#020617;
+padding:15px 25px;
+margin:10px;
+border-radius:8px;
+transition:0.3s;
+}
+
+.skill:hover{
+background:#1e293b;
+transform:translateY(-5px);
+}
+
+/* EXPERIENCE */
+
+.timeline{
+max-width:800px;
+margin:auto;
+text-align:left;
+}
+
+.timeline-item{
+margin-bottom:20px;
+padding:20px;
+background:#020617;
+border-radius:10px;
+}
+
+/* PROJECTS */
+
+.projects{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:#020617;
+padding:20px;
+border-radius:10px;
+width:250px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#1e293b;
+}
+
+/* CONTACT */
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:6px;
+}
+
+button{
+padding:12px 25px;
+background:#38bdf8;
+border:none;
+border-radius:25px;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<h2> Portfolio</h2>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h1>Hello I'm Vinyaaaa </h1>
+<p>Full Stack Developer | Software Engineer</p>
+
+</div>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+I am diploma CSE first year student in Fabtech technical campus, Sangola.
+</p>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Python</div>
+<div class="skill">Java</div>
+<div class="skill">JavaScript</div>
+<div class="skill">React</div>
+<div class="skill">Next.js</div>
+<div class="skill">Node.js</div>
+<div class="skill">AWS</div>
+<div class="skill">MongoDB</div>
+
+</div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+
+<section>
+
+<h2>Work Experience</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Software Engineer</h3>
+<p>Worked on webpages</p>
+</div>
+
+<div class="timeline-item">
+<h3>Machine Learning Internal</h3>
+<p>Developed ML models and data pipelines.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Secure File Transfer</h3>
+<p>Encrypted file transfer system.</p>
+</div>
+
+<div class="card">
+<h3>Math AI Agent</h3>
+<p>AI agent converting text to equations.</p>
+</div>
+
+<div class="card">
+<h3>Game AI</h3>
+<p>Strategy game AI algorithm.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+
+<section id="contact">
+
+
+
+<div class="contact">
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-box">
+        <p><strong>Phone:</strong> +91 9309295057</p>
+        <p><strong>Email:</strong>vinayaklendave898@gmail.com</p>
+        <p><strong>Instagram:</strong> 
+            <a href="https://www.instagram.com/officialvinya112/?hl=am-et">@officialvinyaa112</a>
+        </p>
+    </div>
+</section>
+<button>Send Message</button>
+
+
+
+</section>
+
+
+<footer>
+© 2026 Developer Portfolio
+</footer>
+
+</body>
+</html>
